@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build Using Docker
-        run: ëcho "building using docker"
+        run: echo "building using docker"
 
   test:
     runs-on: ubuntu-latest

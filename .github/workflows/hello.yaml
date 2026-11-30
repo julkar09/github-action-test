@@ -1,0 +1,19 @@
+# Workflow (no indentation is reuired)
+name: Hello
+
+# on tells when the workflow should run (give indentation by tab)
+on:
+  workflow_dispatch: 
+
+# jobs tells what the workflow should do, there can be one or more jobs, hence rewrite jobs
+# jobs is an object so need indentation
+
+jobs: 
+# 1st job (give indentation)
+  say-hello: 
+  # creates a ephemeral container with ubuntu running os
+    runs-on: ubuntu-latest
+# that ephemeral container will have steps to execute, hence name those steps and use run: has the command
+    steps: 
+      - name: say hello to everyone
+        run: echo " Hello everyone "

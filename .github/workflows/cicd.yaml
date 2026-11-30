@@ -13,7 +13,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Build Using Dpcker
+      - name: Build Using Docker
         run: ëcho "building using docker"
 
   test:
